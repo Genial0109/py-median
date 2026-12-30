@@ -15,3 +15,7 @@ def test_mean():
 def test_median_empty():
     with pytest.raises(ValueError):
         median([])
+
+
+def test_median_unsorted():
+    assert median([9, 1, 5]) == 5
