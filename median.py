@@ -11,4 +11,4 @@ def mean(values):
     """Average of a list of numbers."""
     if not values:
         raise ValueError("mean of an empty list")
-    return sum(values) / len(values)
+    return float(sum(values)) / len(values)
